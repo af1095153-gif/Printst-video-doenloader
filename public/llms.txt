@@ -1,15 +1,64 @@
 # KikPin
 
-KikPin is a free, no-login Pinterest downloader for public videos, images, GIFs, reels, and carousels. Paste a Pinterest or pin.it link to preview and download the available original-quality media.
+KikPin (https://kikpin.me) is a free, ad-free, no-login Pinterest downloader. It saves public Pinterest videos in the highest source quality available (including 1080p, 2K, or 4K when provided by Pinterest), Idea Pins with original audio when present, GIFs, carousels, and HD images. KikPin is built and maintained by an independent developer. Contact: support@kikpin.me.
 
-- [KikPin homepage](https://kikpin.me/)
-- [Pinterest Video Downloader](https://kikpin.me/pinterest-video-downloader)
-- [Pinterest Image Downloader](https://kikpin.me/pinterest-image-downloader)
-- [Pinterest GIF Downloader](https://kikpin.me/pinterest-gif-downloader)
-- [Pinterest Idea Pin Downloader](https://kikpin.me/pinterest-idea-pin-downloader)
-- [KikPin Browser Extension](https://kikpin.me/extension)
-- [Pricing](https://kikpin.me/pricing)
-- [About KikPin](https://kikpin.me/about)
-- [Privacy Policy](https://kikpin.me/privacy-policy)
-- [Terms of Use](https://kikpin.me/terms)
-- [How to Download Pinterest Videos](https://kikpin.me/how-to-download-pinterest-videos)
+## Main Features
+
+- Download public Pinterest videos, Idea Pins, GIFs, carousels, and images: https://kikpin.me/
+- Video downloader: https://kikpin.me/pinterest-video-downloader
+- Image downloader: https://kikpin.me/pinterest-image-downloader
+- GIF downloader: https://kikpin.me/pinterest-gif-downloader
+- Idea Pin downloader: https://kikpin.me/pinterest-idea-pin-downloader
+- Carousel downloader: https://kikpin.me/pinterest-carousel-downloader
+- Story downloader: https://kikpin.me/pinterest-story-downloader
+- Browser extensions: https://kikpin.me/extension
+- Supported URLs and formats: https://kikpin.me/supported-urls
+
+Pinterest determines which media files and resolutions are available for each Pin. KikPin does not upscale media or add a watermark. Download and reuse content only when you own it or have permission.
+
+## Multilingual Support (7 Languages)
+
+- English: https://kikpin.me/
+- Russian: https://kikpin.me/ru
+- Hindi: https://kikpin.me/hi
+- Spanish: https://kikpin.me/es
+- Portuguese: https://kikpin.me/pt
+- French: https://kikpin.me/fr
+- German: https://kikpin.me/de
+
+## Free Browser-Based Creator Tools
+
+- Tools hub: https://kikpin.me/tools
+- Pinterest Font Generator: https://kikpin.me/tools/pinterest-font-generator
+- Pinterest Image Resizer: https://kikpin.me/tools/pinterest-image-resizer
+- Pinterest Color Palette Generator: https://kikpin.me/tools/pinterest-color-palette-generator
+- Pinterest Character Counter: https://kikpin.me/tools/pinterest-character-counter
+
+## Official Browser Extensions
+
+- Mozilla Firefox Add-on: https://addons.mozilla.org/addon/kikpin-pinterest-downloader/
+- Microsoft Edge Add-on: https://microsoftedge.microsoft.com/addons/detail/kikpin-pinterest-video-/kpgnbgodaeeapgnahngpaoijkonoboae
+- Extension information: https://kikpin.me/extension
+
+## Key Guides and Blog
+
+- Blog: https://kikpin.me/blog
+- How to Download Pinterest Videos: https://kikpin.me/how-to-download-pinterest-videos
+- Is It Legal & Safe to Download Pinterest Videos?: https://kikpin.me/blog/is-it-legal-safe-to-download-pinterest-videos
+- How to Download Pinterest Videos & Idea Pins with Audio: https://kikpin.me/blog/how-to-download-pinterest-videos-idea-pins-with-audio
+- Save Pinterest Videos to iPhone Camera Roll & Android Gallery: https://kikpin.me/blog/save-pinterest-videos-to-iphone-camera-roll-android-gallery
+
+## Verified Profiles
+
+- SaaSHub: https://www.saashub.com/kikpin
+- Crunchbase: https://www.crunchbase.com/organization/kikpin
+- Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/kikpin-pinterest-video-/kpgnbgodaeeapgnahngpaoijkonoboae
+- Mozilla Firefox Add-ons: https://addons.mozilla.org/addon/kikpin-pinterest-downloader/
+
+## Contact
+
+- Support: mailto:support@kikpin.me
+- About KikPin: https://kikpin.me/about
+- Pricing: https://kikpin.me/pricing
+- Privacy policy: https://kikpin.me/privacy
+- Terms: https://kikpin.me/terms

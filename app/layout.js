@@ -28,6 +28,7 @@ const sameAs = [
   'https://microsoftedge.microsoft.com/addons/detail/kikpin-pinterest-video-/kpgnbgodaeeapgnahngpaoijkonoboae',
   'https://addons.mozilla.org/addon/kikpin-pinterest-downloader/',
   'https://www.crunchbase.com/organization/kikpin',
+  'https://www.saashub.com/kikpin',
 ];
 const structuredDescription = 'Free, watermark-free Pinterest video (1080p/4K), Idea Pin with audio, GIF, carousel & HD image downloader.';
 const structuredData = {

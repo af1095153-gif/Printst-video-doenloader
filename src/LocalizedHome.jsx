@@ -52,10 +52,13 @@ export default function LocalizedHome({ locale = 'en' }) {
               { label: 'Review KikPin on Trustpilot', href: trustpilotUrl, accent: 'group-hover:text-emerald-400' },
             ].map((listing) => (
               <a key={listing.label} href={listing.href} target="_blank" rel="noopener noreferrer" className="group inline-flex min-h-10 items-center rounded-lg border border-white/[0.08] bg-white/[0.025] px-4 py-2 text-xs font-semibold text-zinc-400 transition-colors hover:border-white/20 hover:bg-white/[0.05] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E60023]">
-                <span className={`grayscale transition-[filter,color] group-hover:grayscale-0 ${listing.accent}`}>{listing.label}</span>
+                <span className={`grayscale transition-[filter,color] ${listing.accent}`}>{listing.label}</span>
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
             ))}
+            <a href="https://www.saashub.com/kikpin?utm_source=badge&utm_campaign=badge&utm_content=kikpin&badge_variant=color&badge_kind=approved" target="_blank" rel="noopener noreferrer" aria-label="KikPin badge on SaaSHub">
+              <img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="KikPin badge" style={{ maxWidth: 150 }} loading="lazy" />
+            </a>
           </div>
         </section>
 
